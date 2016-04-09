@@ -17,3 +17,7 @@ Käytät joka päivä laitteita, joiden sisällä on elektroniikkaa. Elektroniik
 ***
 
 ![Sähkövirta](http://farm2.staticflickr.com/1575/26234979462_d18110082e_b.jpg)
+
+***
+
+![Resistanssi](http://farm2.staticflickr.com/1710/26054577150_de3a120f84_b.jpg)
