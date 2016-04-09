@@ -8,7 +8,7 @@ Volotinen V.,  Lesch K.-B. & Haaksikari J. (1990) Elektroniikka 1: Analoginen el
 
 Wikipedia.
 
-Oppimateriaalin perustuu osin tätä huomattavasti laajempaan vuonna 2005 - 2006 toeteutettuun, julkaisemattomaan  materiaalikokonaisuuteen, jonka ovat suunnitelleet Matti Pirttimaa, Olli Eskelinen ja Marko Göös. Tämä aiempi materiaali suunniteltiin kahden opinnäytetyön tarpeisiin:
+Oppimateriaali perustuu osin tätä huomattavasti laajempaan vuonna 2005 - 2006 toeteutettuun, julkaisemattomaan  materiaalikokonaisuuteen, jonka ovat suunnitelleet Matti Pirttimaa, Olli Eskelinen ja Marko Göös. Tämä aiempi materiaali suunniteltiin kahden opinnäytetyön tarpeisiin:
 
 Eskelinen, O. & Göös, M. (2006) Motivoivan oppimateriaalin laatutavoiteteorian kehittäminen teknisen työn elektroniikan opiskeluun. Pro Gradu tutkielma. Turun yliopisto, kasvatustieteiden tiedekunta, Rauman opettajankoulutuslaitos.
 
