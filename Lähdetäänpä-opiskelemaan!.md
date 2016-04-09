@@ -49,3 +49,7 @@ Käytät joka päivä laitteita, joiden sisällä on elektroniikkaa. Elektroniik
 ***
 
 ![Ledin sarjavastus](http://farm2.staticflickr.com/1481/26055670390_93a607e7f8_b.jpg)
+
+***
+
+![Kondensaattorit](http://farm2.staticflickr.com/1568/26236239672_812d418ddc_b.jpg)
