@@ -32,4 +32,4 @@ Käytät joka päivä laitteita, joiden sisällä on elektroniikkaa. Elektroniik
 
 ***
 
-![Vastusten värikoodit](http://farm2.staticflickr.com/1700/26327781305_744b04cb01_b.jpg)
+![Vastusten värikoodit](http://farm2.staticflickr.com/1546/26055108260_445d8ff80e_b.jpg)
