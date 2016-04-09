@@ -1,0 +1,2 @@
+Elektroniikassa ja laitteiden elektronisissa piirilevyissä käyteään paljon erilaisia komponentteja. Aiemmin käytettiin pääasiassa ns. erilliskomponentteja, jotka veivät paljon tilaa piirilevyllä. Nykyään käytetään pääasiassa pieniä pintaliitoskomponentteja, jotka liitetään juottamalla suoraan piirilevyn pintaan. Seuraavassa käymme läpi kuitenkin pääasiassa perinteisiä erilliskomponentteja sekä niiden toimintaperiaatteita.
+ 
