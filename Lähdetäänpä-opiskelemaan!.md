@@ -39,3 +39,5 @@ Käytät joka päivä laitteita, joiden sisällä on elektroniikkaa. Elektroniik
 ![Säätövastukset](http://farm2.staticflickr.com/1487/26302204716_58c558fd9d_b.jpg)
 
 ***
+
+![LDR-vastus](http://farm2.staticflickr.com/1677/26302259146_c0ed08e6e3_b.jpg)
