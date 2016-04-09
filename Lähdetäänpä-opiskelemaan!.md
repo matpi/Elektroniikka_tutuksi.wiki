@@ -33,3 +33,9 @@ Käytät joka päivä laitteita, joiden sisällä on elektroniikkaa. Elektroniik
 ***
 
 ![Vastusten värikoodit](http://farm2.staticflickr.com/1546/26055108260_445d8ff80e_b.jpg)
+
+***
+
+![Säätövastukset](http://farm2.staticflickr.com/1487/26302204716_58c558fd9d_b.jpg)
+
+***
