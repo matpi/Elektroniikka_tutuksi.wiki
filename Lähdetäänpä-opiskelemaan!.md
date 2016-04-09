@@ -9,3 +9,7 @@ Käytät joka päivä laitteita, joiden sisällä on elektroniikkaa. Elektroniik
 ***
 
 ![Atomit_alkuaineet](http://farm2.staticflickr.com/1513/26327240445_cb842c38a1_b.jpg)
+
+***
+
+![Jännite](http://farm2.staticflickr.com/1443/26301346396_f9a5d821e6_b.jpg)
