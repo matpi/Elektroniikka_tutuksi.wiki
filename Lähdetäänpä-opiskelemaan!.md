@@ -25,3 +25,7 @@ Käytät joka päivä laitteita, joiden sisällä on elektroniikkaa. Elektroniik
 ***
 
 ![Ohmin laki](http://farm2.staticflickr.com/1489/25724740893_901021bc0f_b.jpg)
+
+***
+
+![vastukset](http://farm2.staticflickr.com/1681/26327723925_f97965b779_b.jpg)
