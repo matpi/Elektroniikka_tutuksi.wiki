@@ -53,3 +53,7 @@ Käytät joka päivä laitteita, joiden sisällä on elektroniikkaa. Elektroniik
 ***
 
 ![Kondensaattorit](http://farm2.staticflickr.com/1568/26236239672_812d418ddc_b.jpg)
+
+***
+
+![Transistori](http://farm2.staticflickr.com/1671/26328769275_8aac1e51df_b.jpg)
