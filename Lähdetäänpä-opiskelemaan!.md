@@ -41,3 +41,7 @@ Käytät joka päivä laitteita, joiden sisällä on elektroniikkaa. Elektroniik
 ***
 
 ![LDR-vastus](http://farm2.staticflickr.com/1677/26302259146_c0ed08e6e3_b.jpg)
+
+***
+
+![Ldit](http://farm2.staticflickr.com/1578/26262131881_b5a5ef11c6_b.jpg)
