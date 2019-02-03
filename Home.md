@@ -1,4 +1,4 @@
-**Tämä oppimateriaali on tehty erityisesti peruskoulun käsityö- ja teknologiaopetuksen tarpeisiin. Oppimateriaalin sisällöt ovat hyvin yleisluotoisia, ja materiaalissa käsitellyistä asioita löytyy tietoa hyvin monista lähteistä. Erityisesti seuraavia lähdeteoksia on kuitenkin käytetty:**
+**Tämä oppimateriaali on tehty erityisesti käytettäväksi peruskoulun käsityö- ja teknologiaopetuksessa. Oppimateriaalin sisällöt ovat yleisluotoisia, ja materiaalissa käsitellyistä asioista löytyy tietoa hyvin monista lähteistä. Erityisesti seuraavia lähdeteoksia on käytetty:**
 
 Elektroniikan innostemateriaali: Jänniteilmaisin (1996) Step Systems Oy.
 
